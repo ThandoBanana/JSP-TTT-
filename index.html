@@ -9,35 +9,35 @@
 <body>
 
   <div class="container">
-    <h1>Welcome to Tic Tac Toe</h1>
+    <h1> Welcome to Tic Tac Toe </h1>
     <div id="playerSelect">
-      <h3>Player X</h3>
+      <h3> Player 1(X) </h3>
       <input id="playerX" placeholder="Username">
       <input id="passX" type="password" placeholder="Password">
-      <button onclick="registerPlayer('X')">Register X</button>
-      <button onclick="loginPlayer('X')">Login X</button>
-      <button onclick="forgotPassword('X')">Forgot Password X</button>
+      <button onclick="registerPlayer('X')"> Register </button>
+      <button onclick="loginPlayer('X')"> Login </button>
+      <button onclick="forgotPassword('X')"> Forgot Password </button>
       
-      <h3>Player O</h3>
+      <h3> Player 2(O) </h3>
       <input id="playerO" placeholder="Username">
       <input id="passO" type="password" placeholder="Password">
-      <button onclick="registerPlayer('O')">Register O</button>
-      <button onclick="loginPlayer('O')">Login O</button>
-      <button onclick="forgotPassword('O')">Forgot Password O</button>
+      <button onclick="registerPlayer('O')"> Register </button>
+      <button onclick="loginPlayer('O')"> Login </button>
+      <button onclick="forgotPassword('O')"> Forgot Password </button>
       <br><br>
-      <button onclick="startMultiplayerGame()">Start Game</button>
+      <button onclick="startMultiplayerGame()"> Start Game </button>
     </div>
     
     <div id="gameSection" class="hidden">
       <h2 id="status"></h2>
       <div class="board" id="board"></div>
-      <button onclick="resetGame()">Play Again</button>
-      <button onclick="recordScore()">Record Score</button>
-      <button onclick="logoutPlayers()">Logout</button>
+      <button onclick="resetGame()"> Play Again </button>
+      <button onclick="recordScore()"> Record Score </button>
+      <button onclick="logoutPlayers()"> Logout </button>
     </div>
     
     <div id="scoreBoard" class="hidden">
-      <h3>Leaderboard</h3>
+      <h3> Leaderboard </h3>
       <ul id="scoreList"></ul>
     </div>
   </div>
