@@ -24,6 +24,7 @@ function registerPlayer(symbol)
       alert(`Please enter username and password for Player ${symbol}`);
       return;
     }
+    //Username validation
     if (users[username]) {
       alert(`Username already exists. Choose a different one.`);
       return;
@@ -45,6 +46,7 @@ function loginPlayer(symbol)
       alert(`User not found.`);
       return;
     }
+    //Password validation
     if (users[username] !== password) {
       alert(`Incorrect password.`);
       return;
@@ -61,6 +63,8 @@ function forgotPassword(symbol)
       return;
     }
     const newPassword = prompt(`Enter a new password for ${username}:`);
+
+    //Change password validation
     if (newPassword) {
       users[username] = newPassword;
       localStorage.setItem('users', JSON.stringify(users));
@@ -74,6 +78,8 @@ function startMultiplayerGame()
       alert('Both players must log in first.');
       return;
     }
+
+    //Ensure players are different users
     if (players.X === players.O) {
       alert('Players must be different users');
       return;
